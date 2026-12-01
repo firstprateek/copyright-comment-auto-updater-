@@ -112,12 +112,6 @@
     "typescript": "^5.3.0"
   },
   "overrides": {
-    "@vscode/test-cli": {
-      "minimatch": "^11.0.1",
-      "glob": {
-        "minimatch": "^11.0.1"
-      }
-    },
     "serialize-javascript": "^7.1.4"
   }
 }
